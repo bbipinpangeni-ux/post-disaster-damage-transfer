@@ -168,8 +168,8 @@ The webpage will introduce the project, methodology, experimental results, and A
 
 | Name | GitHub |
 |---|---|
-| Yuechen Guo | [Yuechen-Guo](https://github.com/Yuechen-Guo) |
 | Bipin Sharma Pangeni | [bbipinpangeni-ux](https://github.com/bbipinpangeni-ux) |
+| Yuechen Guo | [Yuechen-Guo](https://github.com/Yuechen-Guo) |
 | Yiyao Xu | [yiyao98](https://github.com/yiyao98) |
 
 ## 12. Acknowledgments
