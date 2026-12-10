@@ -81,6 +81,21 @@ Different text prompts and image-reference selection strategies are investigated
 
 Claude is used to interpret visible damage characteristics, explain uncertainty, and recommend human review when appropriate.
 
+## Implementation
+
+The CLIP fine-tuning implementation is available in:
+
+[CLIP Fine-Tuning Notebook](clip_finetuning.ipynb)
+
+The notebook includes:
+
+- Dataset preparation and preprocessing
+- CLIP ViT-B/32 model initialization
+- Supervised model fine-tuning
+- Training and validation
+- Test performance evaluation
+- Classification report and confusion matrix
+
 ## 6. Experimental Results
 
 ### 6.1 Source Model Performance
