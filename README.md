@@ -81,7 +81,7 @@ Different text prompts and image-reference selection strategies are investigated
 
 Claude is used to interpret visible damage characteristics, explain uncertainty, and recommend human review when appropriate.
 
-## Implementation
+### Implementation
 
 The CLIP fine-tuning implementation is available in:
 
